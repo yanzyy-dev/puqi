@@ -1,4 +1,0 @@
-Admin email: yahoomarcelrikudo0@gmail.com
-Admin password: 201115
-
-Change these credentials in lib/config.ts before sharing or deploying publicly.
